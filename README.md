@@ -1,1 +1,3 @@
-# GrupoVetor2
+# GrupoVetor
+
+Repositório do projeto Página 02.
